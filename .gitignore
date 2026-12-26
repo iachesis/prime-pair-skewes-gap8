@@ -1,0 +1,16 @@
+# Lean and Lake build products
+.lake/
+*.olean
+*.ilean
+
+# Python and uv caches
+.uv-cache/
+__pycache__/
+*.py[cod]
+
+# Audit compiler outputs
+.build/
+*.o
+
+# Local operating system metadata
+.DS_Store
